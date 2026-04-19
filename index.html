@@ -8,50 +8,61 @@
 <body>
     <h1>User Registration Form</h1>
     <form >
-First Name:  
- <input type="text"> <br> <br>   
+<label >First Name:</label>  
+ <input type="text" name="First name" placeholder="First name"> <br> <br>   
 
-Last Name: 
- <input type="text"><br><br>
+<label >Last Name: </label>
+ <input type="text" name="Last name " placeholder="Last name "><br><br>
 
-Password: 
- <input type="password"><br><br>
+<label>Password:</label> 
+ <input type="password" name=" password" placeholder="Password"><br><br>
 
-Bio:
- <textarea ></textarea><br><br>
+<label>Bio:</label>
+ <textarea name="bio" rows="4" cols="30" placeholder="Bio"></textarea><br><br>
  <fieldset>
     <legend>Gender</legend>
-<input type="radio" name="Gender" value="Male">
- Male <br>
- <input type="radio" name="Gender" value="Female">
- Female <br>
-  <input type="radio" name="Gender" value="Other">
- Other <br>
+<input type="radio" id="male" name="Gender" value="Male">
+ <label for="male">Male</label> <br>
+ <input type="radio" id="female" name="Gender" value="Female">
+ <label for="female">Female</label> <br>
+ <input type="radio" id="other" name="gender" value="other">
+    <label for="other">Other</label>
+
         </fieldset>
         <br> 
  <fieldset>
-    <legend>Gender</legend>
-<input type="radio" name="interest" value="Music">
- Music<br>
- <input type="radio" name="interest" value="Sports">
- Sports <br>
-  <input type="radio" name="interest" value="reading">
- Reading <br>
+  <legend>Interests</legend>
+<input type="radio" id="music" name="interest" value="Music">
+ <label for="music">Music </label><br>
+ <input type="radio" id="sports" name="interest" value="Sports">
+ <label for="sports">Sports</label> <br>
+  <input type="radio" id="reading" name="interest" value="reading">
+ <label for="reading">Reading</label> <br>
         </fieldset><br>
-        Country: <select>
+        <label >  Country:</label>
+       <select name="country">
             <option value="Pakistan">Pakistan</option>
-            <option value="Afganistan">Afganistan</option>
+            <option value="Afganistan">Afghanistan</option>
             <option value="Australia">Australia</option>
-            <option value="Banladesh">Banladesh</option>
-        </select><br><br>
-        Prefered color: <input type="color">
+            <option value="Banladesh">Bangladesh</option>
+        </select>
+        <br><br> 
+
+        <label >  Preferred color:</label>
+       <input type="color">
         
 <br><br>
-Profile picture:<input type="file">  <br><br>
-Birth Date: <input type="date"><br><br>
-Email: <input type="email"><br><br>
-Website: <input type="url"><br><br>
-Search: <input type="search"><br><br>
+<label>Profile picture:</label>
+<input type="file" name="picture">  <br><br>
+<label>Birth Date:</label>
+<input type="date" name="Birth date"><br><br>
+<label >Email: </label>
+<input type="email" name="email" placeholder="enter your"><br><br>
+<label>Website: </label>
+<input type="url" name=" Website" placeholder="enter URL "><br><br>
+<label >Search: </label>
+<input type="search" name=" search"><br><br>
+
 <button type="submit">submit</button>
     </form>
 </body>
